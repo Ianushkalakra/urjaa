@@ -1,0 +1,138 @@
+body {
+  background-color: #f7931e;
+  font-family: Arial, sans-serif;
+  margin: 0px;
+  width: 1079px;
+}
+
+header {
+  background-color: white;
+  color: white;
+  /* display: flex; */
+  /* justify-content: space-between; */
+  height: 90px;
+  padding: 10px;
+  margin: 0px;
+  width: 1515px;
+}
+
+header img {
+  height: 80px;
+  width: 300px;
+}
+
+/* header nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+  padding-right: 10%;
+} */
+
+
+
+section {
+  text-align: center;
+  padding-top: 50px;
+}
+
+section img {
+  /* height: 1020px;
+  width: 1079px; */
+  padding-left: 35%;
+  padding-top: 10%;
+}
+
+section p {
+  font-size: 24px;
+  color: black;
+}
+
+section button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  margin-left: 35%;
+  width: 300px;
+  font-weight: 600;
+  font-size: x-large;
+}
+
+p.under_the_logo{
+  text-transform: uppercase;
+  padding-left: 35%;
+  font-size: xx-large;
+}
+
+/* aside.heading{
+  margin: 0px;
+} */
+
+/* a.in-nav,button.outline{
+  color: black;
+  font-weight: bolder;
+
+} */
+
+
+
+/* header nav{
+  text-align: right;
+  float: right;
+  margin: 0px;
+  padding: 0px;
+  display: inline;
+  /*justify-content: flex-end; */
+  /* width: 300px; */
+
+/* header button{
+  border-width: 4px;
+  border-radius: 50px;
+  border-color: rgb(0, 0, 0);
+  width: 130px;
+  height: 44px;
+  background-color: transparent;
+  font-size: medium;
+} */
+
+
+a.in-nav{
+  text-decoration: none;
+  color: black;
+  font-weight: bolder;
+  font-size: 25px;
+}
+
+div{
+  float: right;
+  word-spacing: 30px;
+  padding-top: 19px;
+}
+
+button.outline{
+  text-decoration: none;
+  color: black;
+  font-weight: bolder;
+  font-size: 25px; 
+  padding-top: 5%;
+  
+  background-color: transparent;
+  border-radius: 50px;
+  border-width: 4px;
+  padding: 5px;
+}
+
+button.outline:hover{
+  text-decoration: none;
+  color: #fff;
+  font-weight: bolder;
+  font-size: 25px; 
+  padding-top: 5%;
+  
+  background-color: #f7931e;
+  border-color:transparent;
+  border-radius: 50px;
+  border-width: 4px;
+  padding: 5px;
+}
